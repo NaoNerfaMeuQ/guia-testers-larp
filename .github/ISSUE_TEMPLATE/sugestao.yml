@@ -1,0 +1,25 @@
+name: Sugestão de melhoria
+description: Uma ideia para deixar o guia mais fácil
+title: "[Ideia] "
+labels: ["sugestao"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por que ajudaria iniciantes?
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde se aplica
+      options:
+        - Manuais (texto)
+        - Assistente interativo
+        - Ferramenta enviar-logs
+        - Documentos do repositório
+        - Outro

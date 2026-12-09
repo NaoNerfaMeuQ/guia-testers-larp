@@ -1,0 +1,42 @@
+name: Erro ou informação desatualizada no guia
+description: Algo no guia está errado, confuso ou desatualizado
+title: "[Guia] "
+labels: ["conteudo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar! **Este formulário é só para o texto do guia.**
+        Problemas do **programa** (crash, FPS, imagem) vão para os repositórios oficiais (veja `guia/05-pedir-ajuda.md`).
+  - type: input
+    id: arquivo
+    attributes:
+      label: Arquivo
+      description: Qual manual? (ex.: guia/01-instalar-larpcity.md)
+    validations:
+      required: true
+  - type: textarea
+    id: trecho
+    attributes:
+      label: Trecho
+      description: Cole o trecho ou descreva onde está.
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que está errado ou confuso?
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte
+      description: Link para o README, a release ou o texto oficial que mostra o correto.
+  - type: checkboxes
+    id: privacidade
+    attributes:
+      label: Privacidade
+      options:
+        - label: Não colei dados pessoais (nome de usuário do Windows, e-mail, caminhos pessoais).
+          required: true

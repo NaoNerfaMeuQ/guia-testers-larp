@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problema do programa LarpCity (regular)
+    url: https://github.com/larpcity/larp/issues
+    about: Crashes, FPS, imagem e outros problemas do programa vão para o repositório oficial.
+  - name: Problema do programa LarpCity Neo
+    url: https://github.com/larpcity/larpcity-neo/issues
+    about: O Neo tem repositório próprio. Não use o do LarpCity regular para ele.

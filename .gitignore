@@ -1,0 +1,19 @@
+# Este repositório NÃO guarda programas, arquivos do jogo, logs nem saves.
+*.exe
+*.dll
+*.asi
+*.pdb
+*.dmp
+*.zip
+*.7z
+*.rar
+*.log
+*.sav
+saves/
+data/
+cache/
+logs/
+*.bak
+Thumbs.db
+Desktop.ini
+.DS_Store

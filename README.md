@@ -1,0 +1,115 @@
+# Guia para testers do LarpCity (não oficial)
+
+Manuais em **português do Brasil**, escritos para **iniciantes**, que explicam como **instalar, configurar, atualizar e pedir ajuda** no **LarpCity** (build regular) e no **LarpCity Neo** (edição experimental).
+
+> ⚠️ **Este guia é uma iniciativa de voluntários e NÃO é oficial.** Ele não tem ligação com os autores do LarpCity, do LarpCity Neo nem com a desenvolvedora ou a publicadora do jogo. Ele resume os textos que acompanham cada download. **Se algo aqui divergir do README do seu download, vale o README do download.**
+
+> 🔒 **Este repositório está privado durante a revisão.** O conteúdo ainda será conferido antes de ser aberto a outras pessoas (veja [REVISAO.md](REVISAO.md)).
+
+---
+
+## Por onde começar
+
+| Eu quero... | Vá para |
+|---|---|
+| **O caminho mais fácil**: respostas curtas e passos só para o meu PC | [`guia/assistente.html`](guia/assistente.html) (abra no navegador) |
+| Ler tudo do começo | [`guia/README.md`](guia/README.md) |
+| Entender a diferença entre os projetos | [`guia/08-diferenca-entre-projetos.md`](guia/08-diferenca-entre-projetos.md) |
+| Enviar logs sem expor meus dados | [`guia/09-enviar-logs.md`](guia/09-enviar-logs.md) |
+| Algo deu errado | [`guia/06-problemas-comuns.md`](guia/06-problemas-comuns.md) |
+
+> **Como abrir o assistente:** baixe a pasta (**Code → Download ZIP**), extraia e dê duplo clique em `guia/assistente.html`. Ele roda **no seu navegador, sem internet e sem enviar nada**.
+
+---
+
+## O que tem aqui
+
+```
+.
+├── README.md                  ← você está aqui
+├── REVISAO.md                 ← lista de conferência antes de abrir o repositório
+├── CHANGELOG.md               ← o que mudou em cada versão do guia
+├── CONTRIBUTING.md            ← como ajudar a melhorar o guia
+├── SECURITY.md                ← regras de segurança e o que NUNCA entra aqui
+├── CODE_OF_CONDUCT.md
+├── .github/                   ← modelos de issue e de pull request
+└── guia/
+    ├── README.md              ← índice dos manuais
+    ├── assistente.html        ← assistente interativo (passos sob medida)
+    ├── 01-instalar-larpcity.md
+    ├── 02-instalar-neo.md
+    ├── 03-atualizar.md
+    ├── 04-configurar.md
+    ├── 05-pedir-ajuda.md
+    ├── 06-problemas-comuns.md
+    ├── 07-dicionario.md
+    ├── 08-diferenca-entre-projetos.md
+    ├── 09-enviar-logs.md
+    └── ferramentas/
+        ├── enviar-logs.cmd    ← duplo clique: cria um ZIP de logs sem seu nome de usuário
+        └── enviar-logs.ps1
+```
+
+---
+
+## Os manuais
+
+| # | Manual | Para quê |
+|---|---|---|
+| 01 | [Instalar o LarpCity (regular)](guia/01-instalar-larpcity.md) | NVIDIA, AMD e Linux, `nv-profile`, primeiro carregamento |
+| 02 | [Instalar o LarpCity Neo](guia/02-instalar-neo.md) | instalação em pasta nova, `copy-from-larp`, problemas conhecidos |
+| 03 | [Atualizar](guia/03-atualizar.md) | `update-from-old-folder`, zip UPDATE, cache |
+| 04 | [Configurar](guia/04-configurar.md) | `options.ini`, F10, modo para placas fracas, receitas por memória |
+| 05 | [Pedir ajuda](guia/05-pedir-ajuda.md) | repositório certo, o que informar, modelo de pedido |
+| 06 | [Problemas comuns](guia/06-problemas-comuns.md) | causa e solução, em linguagem simples |
+| 07 | [Dicionário](guia/07-dicionario.md) | o que significa cada palavra |
+| 08 | [Diferença entre os projetos](guia/08-diferenca-entre-projetos.md) | regular, Neo e os outros "larp" |
+| 09 | [Enviar logs do jeito certo](guia/09-enviar-logs.md) | `zip-logs`, a ferramenta `enviar-logs` e revisão de privacidade |
+
+## Versões cobertas
+
+| Projeto | Versão usada como base do texto |
+|---|---|
+| LarpCity (regular) | **v1.3.0** |
+| LarpCity Neo | **neo-t5** (teste experimental) |
+
+Os nomes de arquivo mudam a cada versão. No assistente, eles ficam em um único bloco no começo do script (`const V = {...}`) para facilitar a atualização.
+
+---
+
+## As ferramentas
+
+### `enviar-logs` (Windows)
+
+Cria um ZIP na Área de Trabalho com **só** os arquivos de diagnóstico (`play.log`, `crash-*.txt`, `BUILD.txt`, `options.ini`, `recommended-settings.txt` e `settings.ini`) e **troca seu nome de usuário do Windows e o nome do PC** por `USUARIO` e `PC`. **Não altera nenhum arquivo seu, não envia nada pela internet e não inclui saves, cache nem arquivos do jogo.** O código é um script de texto, legível: leia antes de rodar.
+
+### `assistente.html`
+
+Página única, sem dependências, sem rede e sem rastreamento. Responde 4 perguntas (versão, placa, memória, situação) e mostra o passo a passo e as opções sugeridas, mais um gerador do texto do pedido de ajuda.
+
+---
+
+## Princípios
+
+1. **Só fontes oficiais.** O conteúdo vem dos `README`, `BUILD.txt`, notas de release e `CONTRIBUTING` do projeto. Nada de "receitas" sem fonte.
+2. **Sem binários, sem DLLs, sem mods e sem arquivos do jogo** neste repositório. Ele **não distribui** nenhum programa: só explica como usar os downloads oficiais. Veja [SECURITY.md](SECURITY.md).
+3. **Segurança antes de conveniência.** O guia manda baixar só das páginas oficiais, alerta sobre exclusões do antivírus e sobre mods de origem desconhecida.
+4. **Privacidade.** Logs são públicos no GitHub: o guia ensina a revisar antes de enviar.
+5. **Honestidade sobre o que não se sabe.** Onde as fontes se contradizem ou algo não foi testado, o texto diz.
+
+## Links oficiais
+
+- LarpCity (regular): <https://github.com/larpcity/larp>, [releases](https://github.com/larpcity/larp/releases), [issues](https://github.com/larpcity/larp/issues)
+- LarpCity Neo: <https://github.com/larpcity/larpcity-neo>, [releases](https://github.com/larpcity/larpcity-neo/releases), [issues](https://github.com/larpcity/larpcity-neo/issues)
+
+## Como ajudar
+
+Achou um erro, algo desatualizado ou uma dúvida que o guia não responde? Leia o [CONTRIBUTING.md](CONTRIBUTING.md) e abra um *issue* com o modelo certo.
+
+## Licença
+
+**A definir antes de abrir o repositório.** Enquanto isso, nenhuma licença é concedida a terceiros. Os programas citados são software livre (GPL-3.0-or-later) e têm licença própria nos seus pacotes.
+
+## Créditos
+
+Todo o crédito pelos programas é dos autores do LarpCity e do LarpCity Neo, e das pessoas citadas nos repositórios deles. Este guia só tenta ajudar mais gente a testar com segurança.

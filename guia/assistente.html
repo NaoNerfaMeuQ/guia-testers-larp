@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistente de instalação - guia para testers do LarpCity (não oficial)</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2230; --mut:#5b6475; --line:#d9dde5; --acc:#2457d6; --ok:#17794a; --warn:#9a6200; --bad:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14171d; --card:#1d2129; --ink:#e8ebf2; --mut:#9aa3b5; --line:#2e3441; --acc:#7da2ff; --ok:#5fd39b; --warn:#f0b34a; --bad:#ff8a80; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:760px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:1.5rem; margin:.2em 0; } h2 { font-size:1.15rem; margin:0 0 .6em; }
+  .sub { color:var(--mut); margin:0 0 16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin:14px 0; }
+  label { display:block; font-weight:600; margin:12px 0 4px; }
+  select, input[type=text], textarea { width:100%; padding:10px; font:inherit; color:inherit; background:var(--bg); border:1px solid var(--line); border-radius:8px; }
+  textarea { min-height:230px; font-family:Consolas, monospace; font-size:.9rem; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:12px; } @media (max-width:560px){ .row { grid-template-columns:1fr; } }
+  .check { display:flex; gap:8px; align-items:flex-start; font-weight:400; margin:10px 0 0; } .check input { margin-top:.35em; }
+  ol, ul { padding-left:1.3em; } li { margin:.5em 0; }
+  .note, .warn, .bad, .ok { border-radius:8px; padding:10px 12px; margin:10px 0; border:1px solid var(--line); }
+  .warn { border-color:var(--warn); } .bad { border-color:var(--bad); } .ok { border-color:var(--ok); }
+  .warn b:first-child { color:var(--warn); } .bad b:first-child { color:var(--bad); } .ok b:first-child { color:var(--ok); }
+  code, pre { font-family:Consolas, monospace; font-size:.9rem; background:var(--bg); border:1px solid var(--line); border-radius:6px; }
+  code { padding:1px 5px; } pre { padding:10px; overflow:auto; margin:6px 0; }
+  .cmd { position:relative; } .cmd button { position:absolute; top:6px; right:6px; }
+  button { font:inherit; padding:6px 12px; border-radius:8px; border:1px solid var(--acc); background:var(--acc); color:#fff; cursor:pointer; }
+  button.sec { background:transparent; color:var(--acc); }
+  a { color:var(--acc); } .tag { font-size:.8rem; padding:1px 8px; border-radius:99px; border:1px solid var(--line); color:var(--mut); }
+  footer { color:var(--mut); font-size:.85rem; margin-top:30px; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Assistente de instalação</h1>
+  <p class="sub">Responda 4 perguntas e receba o passo a passo certo para o <b>seu</b> PC. Nada é enviado pela internet: tudo roda aqui, no seu navegador. <span class="tag">guia não oficial</span></p>
+
+  <section class="card">
+    <h2>1. Seu PC</h2>
+    <div class="row">
+      <div>
+        <label for="build">Qual versão?</label>
+        <select id="build">
+          <option value="regular">LarpCity regular (recomendado)</option>
+          <option value="neo">LarpCity Neo (experimental)</option>
+        </select>
+      </div>
+      <div>
+        <label for="gpu">Placa de vídeo</label>
+        <select id="gpu">
+          <option value="nvidia">NVIDIA</option>
+          <option value="amd">AMD</option>
+          <option value="linux">Linux / Proton (placa AMD ou NVIDIA)</option>
+          <option value="intel">Intel Arc</option>
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label for="vram">Memória da placa (VRAM)</label>
+        <select id="vram">
+          <option value="4">4 GB ou menos</option>
+          <option value="6" selected>6 GB</option>
+          <option value="8">8 GB</option>
+          <option value="10">10 GB</option>
+          <option value="12">12 GB</option>
+          <option value="16">16 GB ou mais</option>
+        </select>
+      </div>
+      <div>
+        <label for="situ">Situação</label>
+        <select id="situ">
+          <option value="novo">Primeira instalação</option>
+          <option value="atualizar">Já tenho o LarpCity e quero atualizar</option>
+        </select>
+      </div>
+    </div>
+    <label class="check"><input type="checkbox" id="rt" checked> <span>Minha placa tem <b>ray tracing em hardware</b> (NVIDIA RTX, AMD RX 6000 ou mais nova)</span></label>
+    <label class="check"><input type="checkbox" id="lap"> <span>É um <b>notebook</b> com placa de vídeo dedicada</span></label>
+    <p class="note" style="font-size:.9rem">Não sabe a memória da sua placa? Aperte <code>Ctrl + Shift + Esc</code> → <b>Desempenho</b> → <b>GPU</b> → veja <b>Memória de GPU dedicada</b>.</p>
+  </section>
+
+  <section id="out"></section>
+
+  <section class="card">
+    <h2>2. Pedir ajuda (monta o texto para você)</h2>
+    <p class="sub">Preencha o que souber. O texto usa as respostas de cima. Depois é só copiar e colar no GitHub.</p>
+    <label for="ver">Versão exata (primeira linha do <code>play.log</code> ou título da janela)</label>
+    <input type="text" id="ver" placeholder="ex.: neo-t5 (4d5a01f1) ou LarpCity v1.3.0">
+    <div class="row">
+      <div><label for="drv">Versão do driver</label><input type="text" id="drv" placeholder="ex.: 576.80"></div>
+      <div><label for="cpu">Processador e RAM</label><input type="text" id="cpu" placeholder="ex.: Ryzen 7, 16 GB"></div>
+    </div>
+    <label for="oque">O que aconteceu?</label><input type="text" id="oque" placeholder="ex.: o jogo fecha depois de 30 minutos">
+    <label for="passos">Como repetir (passos)</label><input type="text" id="passos" placeholder="ex.: abrir o save, andar até a cidade">
+    <label for="mudei">O que você mudou nas configurações (ou "nada")</label><input type="text" id="mudei" placeholder="ex.: graphics_mode = low">
+    <p><button id="mk">Gerar texto</button></p>
+    <textarea id="txt" readonly placeholder="O texto aparece aqui."></textarea>
+    <p><button class="sec" id="cp">Copiar texto</button> <span id="cpok" class="sub" hidden>Copiado!</span></p>
+    <div class="warn"><b>Antes de postar:</b> o GitHub é <b>público</b>. Anexe os logs com a ferramenta <code>enviar-logs.cmd</code> (veja o <a href="09-enviar-logs.md">guia 09</a>) e <b>revise</b> o ZIP. Nunca envie senhas, e-mails ou saves.</div>
+  </section>
+
+  <footer>
+    Guia feito por voluntários, sem ligação com os autores do projeto. Os nomes de arquivo mudam a cada versão: confira sempre a página de releases oficial.
+    Links: <a href="https://github.com/larpcity/larp/releases">LarpCity regular</a> · <a href="https://github.com/larpcity/larpcity-neo/releases">LarpCity Neo</a>.
+  </footer>
+</main>
+
+<script>
+// ====== EDITE AQUI quando sair uma versão nova ======
+const V = {
+  regular: { versao: "v1.3.0", pagina: "https://github.com/larpcity/larp/releases",
+    zips: { nvidia: "larp-v1.3.0-windows-FULL.zip", amd: "larp-v1.3.0-amd-windows-amd-FULL.zip", linux: "larp-v1.3.0-linux-linux-FULL.zip" },
+    updates: { nvidia: "larp-v1.3.0-windows-UPDATE.zip", amd: "larp-v1.3.0-amd-windows-amd-UPDATE.zip", linux: "larp-v1.3.0-linux-linux-UPDATE.zip" },
+    issues: "https://github.com/larpcity/larp/issues" },
+  neo: { versao: "neo-t5", pagina: "https://github.com/larpcity/larpcity-neo/releases",
+    zips: { nvidia: "larpcity-neo-t5-windows-nvidia-FULL.zip", amd: "larpcity-neo-t5-windows-amd-FULL.zip" },
+    issues: "https://github.com/larpcity/larpcity-neo/issues" }
+};
+// =====================================================
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const cmd = c => `<div class="cmd"><pre>${esc(c)}</pre><button class="sec" onclick="copyText(this.previousElementSibling.textContent, this)">Copiar</button></div>`;
+function copyText(t, btn) { navigator.clipboard.writeText(t).then(() => { if (btn) { const o = btn.textContent; btn.textContent = "Copiado!"; setTimeout(() => btn.textContent = o, 1200); } }); }
+
+function render() {
+  const b = $("build").value, g = $("gpu").value, vram = parseInt($("vram").value, 10), s = $("situ").value;
+  const rt = $("rt").checked, lap = $("lap").checked;
+  const info = V[b]; const out = []; const alerts = [];
+
+  // bloqueios
+  if (g === "intel") alerts.push(["bad", "Intel Arc não é suportada.", "A versão v1.3.0 diz que placas Intel Arc série A não conseguem iniciar. Veja a página de releases para novidades."]);
+  if (b === "neo" && g === "linux") alerts.push(["bad", "O Neo não tem pacote para Linux.", "Use o LarpCity regular para Linux/Proton."]);
+  if (!rt) alerts.push(["bad", "Sem ray tracing em hardware a imagem sai errada.", "Placas como GTX 10 e 16 e AMD RX 5000 ou mais antigas desenham a imagem errada. Nenhuma configuração resolve isso."]);
+  if (vram <= 4) alerts.push(["warn", "Memória de vídeo muito pequena.", "Com 4 GB, o esperado é desempenho ruim e travamentos. " + (b === "neo" ? "No Neo, use o modo `lowest` (abaixo)." : "Considere testar o Neo com o modo `lowest`.")]);
+  if (b === "neo") alerts.push(["warn", "O Neo é experimental.", "Teve muito menos testes. Pode travar ou rodar pior que o LarpCity regular. Sua pasta Larp e seus saves não são alterados."]);
+  const blocked = (g === "intel") || (b === "neo" && g === "linux");
+
+  const html = [];
+  alerts.forEach(a => html.push(`<div class="${a[0]}"><b>${a[0]==="bad"?"Atenção":"Aviso"}:</b> <b>${esc(a[1])}</b> ${esc(a[2])}</div>`));
+  if (blocked) { $("out").innerHTML = `<section class="card"><h2>Resultado</h2>${html.join("")}</section>`; return; }
+
+  const zip = info.zips[g]; const upd = (info.updates || {})[g];
+  const pasta = b === "neo" ? "LarpNeo" : "Larp";
+  const serie = vram >= 16 ? "series-x.cmd" : "series-s.cmd";
+  const heap = (vram >= 8 && vram <= 10) ? 1024 : 2048;
+  const passos = [];
+
+  // download
+  passos.push(`<li><b>Baixe</b> o arquivo <code>${esc(zip)}</code> em <a href="${info.pagina}">${esc(info.pagina)}</a> (abra <b>Assets</b>). ${b==="regular"?"Pegue a versão marcada como <b>Latest</b>.":"O nome muda a cada teste: pegue o mais recente da sua placa."} Se for diferente do nome mostrado aqui, a versão já mudou: escolha o <b>FULL</b> da sua placa.</li>`);
+
+  if (s === "novo") {
+    passos.push(`<li><b>Extraia</b> o zip (botão direito → <b>Extrair tudo</b>) em um lugar como <code>C:\\Jogos</code>. <b>Nunca</b> dentro da pasta do jogo${b==="neo"?" nem dentro da pasta <code>Larp</code>":""}. Você terá a pasta <code>${pasta}</code>.</li>`);
+    if (b === "neo") {
+      passos.push(`<li>Escolha <b>uma</b> opção: se você já usa o LarpCity regular, dê duplo clique em <code>copy-from-larp.cmd</code> e informe a sua pasta <code>Larp</code>. Se não, use <code>configure.cmd</code> e escolha a pasta do seu jogo.</li>`);
+    } else {
+      passos.push(`<li>Dê duplo clique em <code>configure.cmd</code> e escolha a <b>pasta do seu jogo</b> (a que tem o <code>.exe</code> do jogo).</li>`);
+    }
+  } else if (b === "regular") {
+    passos.push(`<li><b>Faça uma cópia da pasta <code>data</code></b> (são seus saves) em outro lugar.</li>`);
+    passos.push(`<li><b>Jeito mais fácil:</b> extraia o <b>FULL</b> em uma <b>pasta nova e vazia</b> e dê duplo clique em <code>update-from-old-folder.cmd</code>. Confira que ele aponta para a pasta onde estão os seus saves antes de apertar Enter.</li>`);
+    passos.push(`<li><b>Jeito alternativo:</b> use <code>${esc(upd||"o arquivo UPDATE")}</code>: extraia na pasta que <b>contém</b> a sua <code>Larp</code> e deixe substituir. Ele troca <code>bin\\launch.ps1</code> (se você editou, refaça as suas linhas). <b>Confira que não ficou <code>Larp\\Larp</code>.</b></li>`);
+  } else {
+    passos.push(`<li>O Neo <b>não tem atualização</b>: extraia o zip novo em uma <b>pasta nova</b> e rode <code>copy-from-larp.cmd</code> para trazer jogo e saves. Se quiser manter saves feitos no Neo antigo, copie <code>LarpNeo\\data\\7952987A\\saves</code>.</li>`);
+  }
+
+  // nv-profile
+  if (g === "nvidia") {
+    const exe = b === "neo" ? "LarpNeo\\bin\\larp.exe nv-profile" : `.\\bin\\larp.exe nv-profile --mb ${heap}`;
+    passos.push(`<li><b>Só uma vez (NVIDIA):</b> abra o <b>PowerShell como administrador</b> dentro da pasta <code>${pasta}</code> e rode o comando abaixo. Ele evita um crash comum.${cmd(exe)}</li>`);
+  }
+  if (lap) passos.push(`<li><b>Notebook:</b> em <b>Configurações do Windows → Sistema → Tela → Elementos gráficos</b>, coloque o <code>larp.exe</code> em <b>Alto desempenho</b> e ligue o carregador.</li>`);
+  if (g === "linux") passos.push(`<li><b>Linux:</b> o pacote usa <code>run.sh</code> com Proton. Se o jogo não mostrar imagem, o script sugere um <b>GE-Proton</b> (<code>PROTONPATH=</code>). Saves ficam em <code>~/.local/share/larp</code>.</li>`);
+
+  // iniciar
+  passos.push(`<li><b>Abra o jogo</b> com <code>${serie}</code>${vram>=13&&vram<16?" (ou <code>series-x.cmd</code>, pois sua memória está entre as duas faixas)":""}.</li>`);
+  const espera = b === "neo" ? "de <b>30 a 60 minutos</b>" : (s === "atualizar" ? "de <b>10 a 60 minutos</b> (depende da versão que você tinha)" : "de <b>10 a 60 minutos</b>");
+  passos.push(`<li><b>Espere o primeiro carregamento:</b> ${espera}, com uma <b>barra de progresso no alto</b>. <b>Não feche</b>, mesmo parecendo parado.${g==="amd"&&b==="neo"?" Na AMD há ainda 10 a 20 min do driver compilando.":""} Depois aperte <b>Enter</b> na tela cinza.</li>`);
+
+  html.push(`<section class="card"><h2>Seu passo a passo <span class="tag">${esc(info.versao)} · ${esc(g.toUpperCase())}</span></h2><ol>${passos.join("")}</ol></section>`);
+
+  // configuração
+  const cfg = [];
+  if (b === "neo") {
+    const gm = vram <= 4 ? "lowest" : (vram <= 8 ? "low" : "default");
+    cfg.push(`<li>Em <code>${pasta}\\options.ini</code>: ${cmd("graphics_mode = " + gm)} ${gm==="lowest"?"No <code>lowest</code>, dois valores de ray tracing nunca foram testados no jogo: se a imagem ficar estranha, volte para <code>low</code>.":""}</li>`);
+    cfg.push(`<li>Se a primeira abertura <b>ficar sem memória</b> (RAM ≤ 32 GB): ${cmd("preload_threads = auto")}</li>`);
+  }
+  if (vram <= 8) {
+    cfg.push(`<li><b>Se a memória de vídeo encher</b> e as texturas piscarem, em <code>${pasta}\\options.ini</code>: ${cmd("stream_budget = 2000")} Esse número é em MB: quanto menor, menos memória, porém menos detalhe. Se as texturas carregarem e sumirem em sequência, <b>suba</b> o valor.</li>`);
+    if (vram === 8) cfg.push(`<li><b>Texturas distantes borradas</b> em placas de 8 GB: a release v1.3.0 diz para <b>aumentar</b> o <code>stream_budget</code> (algo entre 2500 e 3500).</li>`);
+  }
+  cfg.push(`<li>Geração de quadros: comece em <b>2x</b>${b === "neo" ? " (no Neo, 3x e 4x travaram o driver NVIDIA para algumas pessoas)" : ""}.</li>`);
+  if (g === "nvidia") cfg.push(`<li>No menu <b>F10</b>: upscaler <b>DLSS</b> (placas RTX). Sombras de ray tracing em <b>Baixo</b>, se aparecerem "fantasmas".</li>`);
+  if (g === "amd") cfg.push(`<li>Se o menu de pausa, o mapa ou o telefone fecharem sozinhos: limite de VRAM em <b>padrão</b> e <code>stream_budget = 3000</code> (dica da release v1.3.0 para AMD).</li>`);
+  cfg.push(`<li>Dica geral: mude <b>uma coisa por vez</b> e anote.</li>`);
+  html.push(`<section class="card"><h2>Configuração sugerida para a sua memória (${vram>=16?"16+":vram} GB)</h2><ul>${cfg.join("")}</ul><p class="sub">São sugestões baseadas nos textos oficiais, e não garantias. Veja o <a href="04-configurar.md">guia 04</a>.</p></section>`);
+
+  html.push(`<section class="card"><h2>Deu problema?</h2><ul><li><a href="06-problemas-comuns.md">Problemas comuns</a></li><li><a href="09-enviar-logs.md">Como enviar logs do jeito certo</a></li><li>Pedir ajuda: <a href="${info.issues}">${esc(info.issues)}</a> <span class="sub">(o Neo tem repositório próprio: não use o do regular para ele)</span></li></ul></section>`);
+  $("out").innerHTML = html.join("");
+}
+
+function gerar() {
+  const b = $("build").value, g = $("gpu").value;
+  const info = V[b];
+  const t = [
+    `**Versão:** ${$("ver").value || "(preencher)"}  (${b === "neo" ? "LarpCity Neo" : "LarpCity regular"}, ${g})`,
+    `**PC:** placa ${g.toUpperCase()} com ${$("vram").value} GB de VRAM / driver ${$("drv").value || "(?)"} / ${$("cpu").value || "(processador e RAM)"} / ${$("lap").checked ? "notebook" : "desktop"}`,
+    `**O que aconteceu:** ${$("oque").value || "(descrever)"}`,
+    `**O que eu esperava:** (descrever)`,
+    `**Como repetir:** ${$("passos").value || "(passos)"}`,
+    `**Acontece sempre?** (sim / não)`,
+    `**O que eu mudei nas configurações:** ${$("mudei").value || "nada"}`,
+    `**Anexos:** ZIP gerado pelo enviar-logs.cmd (play.log e, se travou, crash-*.txt)`,
+    ``,
+    `Pedir ajuda em: ${info.issues}`
+  ].join("\n");
+  $("txt").value = t;
+}
+
+["build","gpu","vram","situ","rt","lap"].forEach(i => $(i).addEventListener("change", render));
+$("mk").addEventListener("click", gerar);
+$("cp").addEventListener("click", () => { if (!$("txt").value) gerar(); copyText($("txt").value); $("cpok").hidden = false; setTimeout(() => $("cpok").hidden = true, 1500); });
+render();
+</script>
+</body>
+</html>
