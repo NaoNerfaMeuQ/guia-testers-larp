@@ -58,7 +58,7 @@ Este guia explica, **passo a passo e em português simples**, como instalar e co
 
 ## Este guia
 
-- Repositório do guia (para baixar e usar com segurança): **(link a ser preenchido pelo autor)**
+- Repositório do guia (para baixar e usar com segurança): **https://git.gtahub.st/gamingwithhomie69/larpcity**
 - O guia **não distribui** nenhum programa nem arquivo do jogo: só explica como usar os downloads **oficiais**.
 
 ## Links oficiais
