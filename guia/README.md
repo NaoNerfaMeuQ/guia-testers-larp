@@ -8,6 +8,8 @@ Este guia explica, **passo a passo e em português simples**, como instalar e co
 
 ## Quer o caminho mais fácil?
 
+**Primeiro, saiba abrir o assistente:** [guia 00 - Como abrir o assistente](00-abrir-o-assistente.md) (baixar o ZIP, extrair e abrir `COMECE-AQUI.html`).
+
 **Abra o [assistente interativo](assistente.html)** (um arquivo que abre no seu navegador). Você escolhe a versão, a placa e a memória, e ele mostra **só os passos que servem para o seu PC**, com os comandos prontos para copiar. Também monta o texto do pedido de ajuda.
 
 ## Comece aqui (3 passos)
@@ -29,6 +31,7 @@ Este guia explica, **passo a passo e em português simples**, como instalar e co
 
 ## Os guias
 
+0. [00 - Como abrir o assistente (passo a passo)](00-abrir-o-assistente.md)
 1. [01 - Instalar o LarpCity (regular)](01-instalar-larpcity.md)
 2. [02 - Instalar o LarpCity Neo](02-instalar-neo.md)
 3. [03 - Atualizar para uma versão nova](03-atualizar.md)

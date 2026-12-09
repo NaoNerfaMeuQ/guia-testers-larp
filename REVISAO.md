@@ -20,6 +20,12 @@ Este repositório começa **privado**. Marque cada item antes de torná-lo públ
 | Atualizar o Neo com `copy-from-larp.cmd` apontando para uma `LarpNeo` **antiga** | `guia/03` | Testar ou remover a frase |
 | `nv-profile --mb 1024` para 8 a 10 GB e `2048` nos demais | `guia/01`, `guia/assistente.html` | Vem do README da v1.3.0; conferir se mudou |
 
+## 2b. Regras dos formulários de issue (conferidas em 2026-12-09)
+
+- **LarpCity regular:** formulário "Bug / Crash Report" **obrigatório** (issues em branco desligados), com campos e três caixinhas de confirmação; o `play.log` ou `zip-logs` e os dados do hardware são exigidos, e o formulário avisa que pedidos incompletos podem ser fechados. Dúvidas vão para o chat Fluxer.
+- **LarpCity Neo:** **sem formulário** (issues em branco ligados) e **sem exigência de log escrita nos modelos**. O `README-NEO.txt` é que pede o `play.log` e o `crash-*.txt`. Aviso de segurança: não executar comandos nem arquivos postados por outros em comentários.
+- [ ] Reconferir periodicamente: os formulários podem mudar. Não foi possível ler as listas de opções dos campos "Platform", "Console Profile" e "Target Platform".
+
 ## 3. Segurança e privacidade
 
 - [ ] Ler `guia/ferramentas/enviar-logs.ps1` por inteiro (é pequeno) e confirmar que só faz o que o texto diz.
@@ -38,5 +44,5 @@ Este repositório começa **privado**. Marque cada item antes de torná-lo públ
 ## 5. Publicação
 
 - [ ] Habilitar **Issues** e os modelos em `.github/`.
-- [ ] (Opcional) Ativar o **GitHub Pages** para o `assistente.html` abrir direto pela web.
+- [ ] (Opcional, recomendado) Ativar o **GitHub Pages** (Settings → Pages → Branch `main`, pasta `/ (root)`). O assistente passa a ter um endereço normal (`.../guia/assistente.html`) e ninguém precisa baixar nada. Depois, troque o texto do README para apontar para o link.
 - [ ] Mudar a visibilidade para **público** apenas depois de marcar tudo acima.

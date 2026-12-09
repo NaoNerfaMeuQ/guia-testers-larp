@@ -99,10 +99,12 @@
     <p><button id="mk">Gerar texto</button></p>
     <textarea id="txt" readonly placeholder="O texto aparece aqui."></textarea>
     <p><button class="sec" id="cp">Copiar texto</button> <span id="cpok" class="sub" hidden>Copiado!</span></p>
+    <div class="warn"><b>Regra do LarpCity regular:</b> o formulário é obrigatório e pede o <b>log completo</b> (<code>play.log</code> ou <code>zip-logs</code>). Pedidos incompletos podem ser fechados. O texto abaixo ajuda a preencher cada campo (<a href="05-pedir-ajuda.md">guia 05</a>). No <b>Neo</b> não há formulário, mas o README pede as mesmas informações.</div>
     <div class="warn"><b>Antes de postar:</b> o GitHub é <b>público</b>. Anexe os logs com a ferramenta <code>enviar-logs.cmd</code> (veja o <a href="09-enviar-logs.md">guia 09</a>) e <b>revise</b> o ZIP. Nunca envie senhas, e-mails ou saves.</div>
   </section>
 
   <footer>
+    Não sabe como abrir esta página? Veja o <a href="00-abrir-o-assistente.md">guia 00</a>.<br>
     Guia feito por voluntários, sem ligação com os autores do projeto. Os nomes de arquivo mudam a cada versão: confira sempre a página de releases oficial.
     Links: <a href="https://github.com/larpcity/larp/releases">LarpCity regular</a> · <a href="https://github.com/larpcity/larpcity-neo/releases">LarpCity Neo</a>.
   </footer>
@@ -206,14 +208,16 @@ function gerar() {
   const b = $("build").value, g = $("gpu").value;
   const info = V[b];
   const t = [
-    `**Versão:** ${$("ver").value || "(preencher)"}  (${b === "neo" ? "LarpCity Neo" : "LarpCity regular"}, ${g})`,
-    `**PC:** placa ${g.toUpperCase()} com ${$("vram").value} GB de VRAM / driver ${$("drv").value || "(?)"} / ${$("cpu").value || "(processador e RAM)"} / ${$("lap").checked ? "notebook" : "desktop"}`,
+    `**Versão e build (primeira linha do play.log):** ${$("ver").value || "(preencher)"}  (${b === "neo" ? "LarpCity Neo" : "LarpCity regular"}, ${g})`,
+    `**Perfil:** ${b === "neo" ? "(series-s ou series-x)" : ($("vram").value >= 16 ? "series-x" : "series-s")}`,
+    `**Hardware, driver e Windows:** placa ${g.toUpperCase()} com ${$("vram").value} GB de VRAM (modelo exato: ?) / driver ${$("drv").value || "(versão exata)"} / ${$("cpu").value || "(processador e RAM)"} / Windows (versão) / ${$("lap").checked ? "notebook" : "desktop"}`,
     `**O que aconteceu:** ${$("oque").value || "(descrever)"}`,
     `**O que eu esperava:** (descrever)`,
     `**Como repetir:** ${$("passos").value || "(passos)"}`,
     `**Acontece sempre?** (sim / não)`,
-    `**O que eu mudei nas configurações:** ${$("mudei").value || "nada"}`,
-    `**Anexos:** ZIP gerado pelo enviar-logs.cmd (play.log e, se travou, crash-*.txt)`,
+    `**Configurações, variáveis LARP_* e mods ativos:** ${$("mudei").value || "stock / no mods"}`,
+    `**Logs (arquivo inteiro):** ZIP do zip-logs ou do enviar-logs.cmd (play.log completo e, se travou, crash-*.txt)`,
+    `**Conferi:** versão mais recente do meu canal / procurei pedidos iguais / sem arquivos do jogo, chaves ou pirataria`,
     ``,
     `Pedir ajuda em: ${info.issues}`
   ].join("\n");

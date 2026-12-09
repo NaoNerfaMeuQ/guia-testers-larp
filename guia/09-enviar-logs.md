@@ -4,6 +4,8 @@
 
 > Os pedidos de ajuda no GitHub são **públicos**. Qualquer pessoa pode ler o que você anexar. Por isso, **revise** os logs antes de enviar.
 
+> **O log tem que ser o arquivo inteiro.** O formulário do LarpCity regular avisa que pedidos **sem o `play.log` ou o `zip-logs`** (e sem os dados do hardware) podem ser **fechados como incompletos**. Não cole só um pedaço e não mande foto da tela: o começo do arquivo, que mostra versão, placa e driver, é essencial. Veja as regras completas no [guia 05](05-pedir-ajuda.md).
+
 ---
 
 ## Jeito mais fácil: a ferramenta `enviar-logs.cmd`

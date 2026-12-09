@@ -8,17 +8,28 @@ Manuais em **português do Brasil**, escritos para **iniciantes**, que explicam 
 
 ---
 
+## 🚀 Abrir o assistente em 4 passos (o caminho mais fácil)
+
+1. Clique no botão verde **`< > Code`** (no alto desta página) e depois em **Download ZIP**.
+2. Abra a pasta **Downloads**, clique com o botão **direito** no ZIP e escolha **Extrair tudo → Extrair**.
+3. Dentro da pasta extraída, dê **duplo clique** em **`COMECE-AQUI.html`**.
+4. O navegador abre o assistente. Responda as perguntas e siga os passos.
+
+> ⚠️ **Não clique em `assistente.html` aqui no GitHub**: o site mostra o **código** da página, não a página funcionando. Baixe e abra no seu computador. Deu errado? Veja o [guia 00](guia/00-abrir-o-assistente.md).
+
+---
+
 ## Por onde começar
 
 | Eu quero... | Vá para |
 |---|---|
-| **O caminho mais fácil**: respostas curtas e passos só para o meu PC | [`guia/assistente.html`](guia/assistente.html) (abra no navegador) |
+| **O caminho mais fácil**: respostas curtas e passos só para o meu PC | **Baixe o ZIP e abra `COMECE-AQUI.html`** (veja os 4 passos acima ou o [guia 00](guia/00-abrir-o-assistente.md)) |
 | Ler tudo do começo | [`guia/README.md`](guia/README.md) |
 | Entender a diferença entre os projetos | [`guia/08-diferenca-entre-projetos.md`](guia/08-diferenca-entre-projetos.md) |
 | Enviar logs sem expor meus dados | [`guia/09-enviar-logs.md`](guia/09-enviar-logs.md) |
 | Algo deu errado | [`guia/06-problemas-comuns.md`](guia/06-problemas-comuns.md) |
 
-> **Como abrir o assistente:** baixe a pasta (**Code → Download ZIP**), extraia e dê duplo clique em `guia/assistente.html`. Ele roda **no seu navegador, sem internet e sem enviar nada**.
+> O assistente roda **no seu navegador, sem internet e sem enviar nada**.
 
 ---
 
@@ -27,6 +38,7 @@ Manuais em **português do Brasil**, escritos para **iniciantes**, que explicam 
 ```
 .
 ├── README.md                  ← você está aqui
+├── COMECE-AQUI.html           ← duplo clique: abre o assistente no navegador
 ├── REVISAO.md                 ← lista de conferência antes de abrir o repositório
 ├── CHANGELOG.md               ← o que mudou em cada versão do guia
 ├── CONTRIBUTING.md            ← como ajudar a melhorar o guia
@@ -36,6 +48,7 @@ Manuais em **português do Brasil**, escritos para **iniciantes**, que explicam 
 └── guia/
     ├── README.md              ← índice dos manuais
     ├── assistente.html        ← assistente interativo (passos sob medida)
+    ├── 00-abrir-o-assistente.md
     ├── 01-instalar-larpcity.md
     ├── 02-instalar-neo.md
     ├── 03-atualizar.md
@@ -56,11 +69,12 @@ Manuais em **português do Brasil**, escritos para **iniciantes**, que explicam 
 
 | # | Manual | Para quê |
 |---|---|---|
+| 00 | [Como abrir o assistente](guia/00-abrir-o-assistente.md) | baixar, extrair e abrir no navegador, com soluções para cada erro |
 | 01 | [Instalar o LarpCity (regular)](guia/01-instalar-larpcity.md) | NVIDIA, AMD e Linux, `nv-profile`, primeiro carregamento |
 | 02 | [Instalar o LarpCity Neo](guia/02-instalar-neo.md) | instalação em pasta nova, `copy-from-larp`, problemas conhecidos |
 | 03 | [Atualizar](guia/03-atualizar.md) | `update-from-old-folder`, zip UPDATE, cache |
 | 04 | [Configurar](guia/04-configurar.md) | `options.ini`, F10, modo para placas fracas, receitas por memória |
-| 05 | [Pedir ajuda](guia/05-pedir-ajuda.md) | repositório certo, o que informar, modelo de pedido |
+| 05 | [Pedir ajuda](guia/05-pedir-ajuda.md) | as **regras dos formulários oficiais**, o log completo, o que muda no Neo |
 | 06 | [Problemas comuns](guia/06-problemas-comuns.md) | causa e solução, em linguagem simples |
 | 07 | [Dicionário](guia/07-dicionario.md) | o que significa cada palavra |
 | 08 | [Diferença entre os projetos](guia/08-diferenca-entre-projetos.md) | regular, Neo e os outros "larp" |

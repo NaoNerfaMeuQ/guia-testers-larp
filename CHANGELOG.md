@@ -2,6 +2,18 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). As datas seguem o padrão `AAAA-MM-DD`.
 
+## [0.2.0]
+
+### Adicionado
+- `COMECE-AQUI.html`: duplo clique na pasta extraída leva direto ao assistente.
+- `guia/00-abrir-o-assistente.md`: como baixar, extrair e abrir o assistente, com solução para cada erro comum.
+- Aviso para **não** abrir `assistente.html` direto no GitHub (mostra o código, não a página).
+
+### Alterado
+- `guia/05-pedir-ajuda.md` reescrito a partir dos formulários oficiais: o LarpCity regular **exige formulário e log** (`play.log` ou `zip-logs`), e o Neo **não tem formulário** (o README dele é que pede o log).
+- O gerador de texto do assistente segue os campos do formulário oficial do regular.
+- `guia/09-enviar-logs.md`: reforço de que o log tem que ser o arquivo inteiro.
+
 ## [Não lançado]
 
 ### Pendente
