@@ -111,7 +111,7 @@ Página única, sem dependências, sem rede e sem rastreamento. Responde 4 pergu
 ## Links oficiais
 
 - LarpCity (regular): <https://github.com/larpcity/larp>, [releases](https://github.com/larpcity/larp/releases), [issues](https://github.com/larpcity/larp/issues)
-- LarpCity Neo (cópia alternativa: <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>): <https://github.com/larpcity/larpcity-neo>, [releases](https://github.com/larpcity/larpcity-neo/releases), [issues](https://github.com/larpcity/larpcity-neo/issues)
+- LarpCity Neo (alternativo, fora do GitHub: <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>): <https://github.com/larpcity/larpcity-neo>, [releases](https://github.com/larpcity/larpcity-neo/releases), [issues](https://github.com/larpcity/larpcity-neo/issues)
 
 ## Como ajudar
 

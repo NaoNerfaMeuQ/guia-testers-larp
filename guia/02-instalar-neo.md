@@ -15,7 +15,7 @@ Tempo total: uns **15 minutos** para instalar, mais **30 a 60 minutos** de esper
 ## Passo 1: baixar
 
 1. Abra <https://github.com/larpcity/larpcity-neo/releases>.
-   > **Cópia alternativa:** os mesmos arquivos (neo-t1 a neo-t5) também estão em <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>, num servidor Forgejo (não é o GitHub). Quem publica ali é uma conta pessoal (`gamingwithhomie69`) e a página diz que é uma **cópia** do projeto. O guia **não consegue confirmar** que ela é oficial: prefira o GitHub e, em qualquer dos dois, **confira o SHA-256** do arquivo com o `sha256.txt` da mesma página.
+   > **Endereço alternativo (fora do GitHub):** o projeto também publica o Neo (neo-t1 a neo-t5) em <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>, num servidor Forgejo, para não depender só do GitHub. Use o que preferir e, em qualquer dos dois, **confira o SHA-256** do arquivo com o `sha256.txt` da mesma página. Os pedidos de ajuda do Neo continuam indo para o GitHub (veja o [guia 05](05-pedir-ajuda.md)).
 2. Escolha a versão mais recente (todas são marcadas como teste).
 3. Abra **Assets** e baixe o `.zip` da sua placa:
    - `...-windows-nvidia-FULL.zip` para **NVIDIA**,

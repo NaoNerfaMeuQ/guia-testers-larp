@@ -22,7 +22,7 @@ Existem **vários projetos com nome parecido**. Isso confunde muita gente. Aqui 
 | **Cache de shaders** | Reaproveitado entre versões próximas | Tem **cache próprio**; muitos testes **reconstroem tudo** (30 a 60 min) |
 | **Recursos que faltam** | Nenhum dos abaixo | Trainer, outros idiomas além do inglês, DualSense completo; F10 mais simples |
 | **Novidades** | Vêm com mais calma | Aparecem **mais rápido** (várias versões "t1, t2, t3...") |
-| **Onde baixar** | <https://github.com/larpcity/larp/releases> | <https://github.com/larpcity/larpcity-neo/releases> (cópia: <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>) |
+| **Onde baixar** | <https://github.com/larpcity/larp/releases> | <https://github.com/larpcity/larpcity-neo/releases> (alternativo, fora do GitHub: <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>) |
 | **Onde pedir ajuda** | <https://github.com/larpcity/larp/issues> | <https://github.com/larpcity/larpcity-neo/issues> |
 | **Como reconhecer** | Título da janela: "LarpCity v1.x" | Título: "LarpCity Neo", build `neo-tN` |
 

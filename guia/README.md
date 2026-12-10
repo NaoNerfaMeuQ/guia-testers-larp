@@ -65,7 +65,7 @@ Este guia explica, **passo a passo e em português simples**, como instalar e co
 
 - LarpCity regular: <https://github.com/larpcity/larp/releases>
 - LarpCity Neo: <https://github.com/larpcity/larpcity-neo/releases>
-- LarpCity Neo, cópia alternativa (Forgejo, conta pessoal; confira o SHA-256): <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>
+- LarpCity Neo, endereço alternativo do projeto, fora do GitHub (confira o SHA-256): <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>
 - Pedir ajuda (regular): <https://github.com/larpcity/larp/issues>
 - Pedir ajuda (Neo): <https://github.com/larpcity/larpcity-neo/issues>
 
