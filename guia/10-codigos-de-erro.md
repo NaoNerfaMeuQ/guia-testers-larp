@@ -179,6 +179,10 @@ Abra `Larp\data\7952987A\crashes.log`, olhe a linha `#0` no fim (algo como `...d
 
 ---
 
+> **DLSS com Streamline dando `0xBAD00004` ou "NGX is not ready"?** Veja o [guia 11](11-streamline-dlss-frame-generation.md).
+
+---
+
 ## Linux / Proton
 
 - Use o zip **Linux/Proton** e os scripts da pasta `linux/` (veja o `README-LINUX.txt`). **Não** use `configure.cmd` nem `series-x.cmd`.
