@@ -2,6 +2,8 @@
 
 > **Atalho:** o [assistente](assistente.html) monta o texto do pedido para você (seção 2 da página). Não sabe abrir o assistente? Veja o [guia 00](00-abrir-o-assistente.md).
 
+> **Antes de pedir ajuda:** procure o seu código de erro no [guia 10](10-codigos-de-erro.md). Muitos erros já têm solução.
+
 Pedir ajuda direito faz você ser respondido **mais rápido**. E, no LarpCity regular, **pedidos incompletos podem ser fechados** sem resposta. Siga este roteiro.
 
 ---

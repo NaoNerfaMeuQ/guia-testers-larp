@@ -40,6 +40,7 @@ Este guia explica, **passo a passo e em português simples**, como instalar e co
 6. [06 - Problemas comuns](06-problemas-comuns.md)
 7. [07 - Dicionário (o que significa cada palavra)](07-dicionario.md)
 8. [08 - Qual é a diferença entre os projetos?](08-diferenca-entre-projetos.md)
+10. [10 - Códigos de erro e como resolver](10-codigos-de-erro.md)
 9. [09 - Como enviar logs do jeito certo](09-enviar-logs.md) (com a ferramenta `ferramentas\enviar-logs.cmd`)
 
 ## O que você precisa antes de tudo

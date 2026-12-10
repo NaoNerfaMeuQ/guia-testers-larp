@@ -75,6 +75,7 @@ Manuais em **português do Brasil**, escritos para **iniciantes**, que explicam 
 | 06 | [Problemas comuns](guia/06-problemas-comuns.md) | causa e solução, em linguagem simples |
 | 07 | [Dicionário](guia/07-dicionario.md) | o que significa cada palavra |
 | 08 | [Diferença entre os projetos](guia/08-diferenca-entre-projetos.md) | regular, Neo e os outros "larp" |
+| 10 | [Códigos de erro e soluções](guia/10-codigos-de-erro.md) | tabela de códigos (`0x887A0005`, `0xC0000005`...) e o que fazer, baseada no guia oficial |
 | 09 | [Enviar logs do jeito certo](guia/09-enviar-logs.md) | `zip-logs`, a ferramenta `enviar-logs` e revisão de privacidade |
 
 ## Versões cobertas
