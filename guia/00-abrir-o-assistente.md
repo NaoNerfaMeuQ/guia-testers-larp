@@ -50,6 +50,6 @@ Ele abre o navegador e leva você direto ao assistente.
 | **A página mostra "arquivo não encontrado"** ou os links não funcionam | Você abriu de dentro do ZIP. **Extraia** (Passo 2) e abra de novo. |
 | **Abriu no Bloco de Notas ou no VS Code**, mostrando um monte de código | Clique com o botão **direito** no arquivo → **Abrir com** → escolha **Microsoft Edge**, **Chrome** ou **Firefox**. |
 | **O Windows mostra "Proteger seu PC"** ou um aviso de segurança | Isso não acontece com arquivos `.html`. Se acontecer, **não continue** e confira se baixou o ZIP pelo botão **Code → Download ZIP** do repositório certo. |
-| **Não acho o botão verde "Code"** | Você precisa estar na **página principal** do repositório (não dentro de uma pasta). Se o repositório for privado, você precisa ter sido convidado e estar **logado** no GitHub. |
+| **Não acho o botão verde "Code"** | Você precisa estar na **página principal** do repositório (não dentro de uma pasta). |
 | **A página abre, mas as caixas não mudam nada** | Seu navegador está com scripts bloqueados. Teste em outro navegador (Edge ou Chrome). |
 | **Prefiro não baixar nada** | Leia os guias em texto, direto no GitHub, começando por [`guia/README.md`](README.md). O assistente é só um atalho. |
