@@ -53,7 +53,3 @@ Ele abre o navegador e leva você direto ao assistente.
 | **Não acho o botão verde "Code"** | Você precisa estar na **página principal** do repositório (não dentro de uma pasta). Se o repositório for privado, você precisa ter sido convidado e estar **logado** no GitHub. |
 | **A página abre, mas as caixas não mudam nada** | Seu navegador está com scripts bloqueados. Teste em outro navegador (Edge ou Chrome). |
 | **Prefiro não baixar nada** | Leia os guias em texto, direto no GitHub, começando por [`guia/README.md`](README.md). O assistente é só um atalho. |
-
-## Uma forma ainda mais fácil (para quem mantém o guia)
-
-Quando o repositório for **público**, é possível ligar o **GitHub Pages**. Aí o assistente passa a ter **um endereço normal na internet**, e ninguém precisa baixar nada: é só abrir o link. Veja o `REVISAO.md`.

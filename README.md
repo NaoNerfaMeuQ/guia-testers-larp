@@ -4,8 +4,6 @@ Manuais em **português do Brasil**, escritos para **iniciantes**, que explicam 
 
 > ⚠️ **Este guia é uma iniciativa de voluntários e NÃO é oficial.** Ele não tem ligação com os autores do LarpCity, do LarpCity Neo nem com a desenvolvedora ou a publicadora do jogo. Ele resume os textos que acompanham cada download. **Se algo aqui divergir do README do seu download, vale o README do download.**
 
-> 🔒 **Este repositório está privado durante a revisão.** O conteúdo ainda será conferido antes de ser aberto a outras pessoas (veja [REVISAO.md](REVISAO.md)).
-
 ---
 
 ## 🚀 Abrir o assistente em 4 passos (o caminho mais fácil)
@@ -39,7 +37,6 @@ Manuais em **português do Brasil**, escritos para **iniciantes**, que explicam 
 .
 ├── README.md                  ← você está aqui
 ├── COMECE-AQUI.html           ← duplo clique: abre o assistente no navegador
-├── REVISAO.md                 ← lista de conferência antes de abrir o repositório
 ├── CHANGELOG.md               ← o que mudou em cada versão do guia
 ├── CONTRIBUTING.md            ← como ajudar a melhorar o guia
 ├── SECURITY.md                ← regras de segurança e o que NUNCA entra aqui
@@ -122,7 +119,7 @@ Achou um erro, algo desatualizado ou uma dúvida que o guia não responde? Leia 
 
 ## Licença
 
-**A definir antes de abrir o repositório.** Enquanto isso, nenhuma licença é concedida a terceiros. Os programas citados são software livre (GPL-3.0-or-later) e têm licença própria nos seus pacotes.
+**Ainda não definida.** Enquanto isso, nenhuma licença é concedida a terceiros. Os programas citados são software livre (GPL-3.0-or-later) e têm licença própria nos seus pacotes.
 
 ## Créditos
 
