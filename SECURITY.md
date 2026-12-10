@@ -16,6 +16,7 @@ O guia **só aponta** para as páginas oficiais de download. Se você encontrar 
 O guia manda baixar apenas das páginas de *releases* oficiais:
 - <https://github.com/larpcity/larp/releases>
 - <https://github.com/larpcity/larpcity-neo/releases>
+- Cópia do Neo em outro servidor (conta pessoal, não verificada como oficial): <https://git.gtahub.st/gamingwithhomie69/larpcity-neo-full/releases>
 
 Cada release publica o **SHA-256** dos arquivos. Quem **mantém este guia** confere os arquivos das versões recomendadas.
 
